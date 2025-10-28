@@ -43,13 +43,13 @@ Key Steps
 ---
 
 
-## 🚀 Next Steps
+Next Steps
 - Build Tableau / Power BI dashboards for state- and city-level income visualization.  
 - Explore correlations between geographic and socioeconomic factors.  
 
 ---
 
-## 📚 Credits
+Credits
 *Data used for educational purposes (AnalystBuilder / Alex Freberg).*  
 
 
